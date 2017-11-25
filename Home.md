@@ -29,3 +29,11 @@
 
 ## Tslint rules
 * tslint-config-poetez
+
+## Testing suite
+* enzyme
+
+## Eslint for config
+* eslint
+* eslint-config-airbnb-base
+* eslint-plugin-import
